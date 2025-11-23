@@ -1,0 +1,23 @@
+{
+  "name": "website-summarizer",
+  "version": "1.0.0",
+  "description": "A Node.js application that scrapes websites and generates summaries using OpenAI API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "openai",
+    "web-scraping",
+    "summarization"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.20.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1"
+  }
+}
